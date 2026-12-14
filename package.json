@@ -1,0 +1,5 @@
+{
+  "name": "canun",
+  "version": "0.1.0",
+  "description": "canun - caret zero for version strings, in TypeScript"
+}
